@@ -1,3 +1,7 @@
+> [!NOTE]
+> このリポジトリは [RNA4219/anything-frontend-art-direction](https://github.com/RNA4219/anything-frontend-art-direction) のフォークです。
+> 元のリポジトリから `docs/shiomachi-film.png` のみを削除しています。
+
 # Anything Frontend Art Direction
 
 **日本語** · [English](README.en.md) · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
